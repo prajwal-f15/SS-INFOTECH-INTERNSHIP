@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="sidebar">
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">Total</span>
+                    <span class="stat-number" id="totalCount">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Done</span>
+                    <span class="stat-number" id="doneCount">0</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="top-section">
+                <h1>My Tasks</h1>
+                <div class="input-container">
+                    <input type="text" id="taskInput" placeholder="What needs to be done?" autocomplete="off">
+                    <button class="btn-add" onclick="addTask()">Add</button>
+                </div>
+            </div>
+
+            <div class="tasks-container">
+                <ul id="taskList" class="task-list"></ul>
+                <div class="empty-state" id="emptyState">
+                    <p>No tasks yet. Add one to get started!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

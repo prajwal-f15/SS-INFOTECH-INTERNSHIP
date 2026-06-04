@@ -1,0 +1,122 @@
+</body>
+</html><!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Form</title>
+
+    <style>
+        body{
+            background:pink;
+            font-family:Arial;
+        }
+
+        .box{
+            width:500px;
+            background:white;
+            margin:auto;
+            padding:20px;
+            border-radius:10px;
+        }
+
+        input, textarea, select{
+            margin:5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h1 align="center">Student Registration Form</h1>
+
+<form onsubmit="return registrationForm()">
+
+
+<br><br>
+
+Roll No :
+<input type="text" required><br><br>
+
+Student Name :
+<input type="text" id="sname" placeholder="First Name" required>
+<input type="text" placeholder="Last Name" required><br><br>
+
+Father Name :
+<input type="text" placeholder="Father Name" required><br><br>
+
+DOB :
+<input type="date" required><br><br>
+
+Mobile :
+<input type="number" required><br><br>
+
+Email (Optional :
+<input type="email" ><br><br>
+
+Password :
+<input type="password" required><br><br>
+
+Gender :
+<input type="radio" name="g" required> Male
+<input type="radio" name="g" required> Female
+<br><br>
+
+Department :
+<input type="checkbox"> CSE
+<input type="checkbox"> IT
+<input type="checkbox"> ECE
+<br><br>
+
+Course :
+<select required>
+    <option value="">Select Course</option>
+    <option>B.Tech</option>
+    <option>BCA</option>
+</select>
+<br><br>
+
+Photo :
+<input type="file">
+<br><br>
+
+City :
+<input type="text">
+<br><br>
+
+Address :
+<textarea></textarea>
+<br><br>
+
+<button type="submit" onclick="showPopup" >
+    Register
+</button>
+
+</form>
+
+</div>
+<script>
+
+function showPopup() {
+
+    let studentName =
+    document.getElementById("sname").value;
+
+    alert("Welcome " + studentName);
+
+}
+
+function registrationForm(){
+
+    showPopup();
+
+    alert("Successfully Registered!");
+
+    return true;
+}
+
+</script>
+
+</body>
+</html>
